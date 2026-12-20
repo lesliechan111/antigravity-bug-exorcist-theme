@@ -1,0 +1,55 @@
+// 急急如律令 · 阴 —— 子时开坛
+// 玄黑为底，发光朱砂为主色，符金字符串，鬼火青函数，紫气类型
+{
+  "id": "yin",
+  "label": "急急如律令",
+  "mode": "dark",
+  "seeds": {
+    // 核心
+    "background": "#0E0B10",        // 玄
+    "foreground": "#EDE2CB",        // 月白宣纸
+    "primary": "#FF4B33",           // 发光朱砂
+    "primaryForeground": "#1A0705",
+    "codeForeground": "#F3C24F",    // 符金
+
+    // 表面与状态
+    "sidebar": "#09070B",
+    "card": "#19141C",
+    "homeGlow": "#FF3B2A3D",        // 坛火红光
+    "border": "#FFE7C21A",
+    "cardBorder": "#FF4B3333",      // 朱砂发丝线
+    "link": "#67E0C0",              // 鬼火青
+    "success": "#6EDB9A",
+    "warning": "#F3C24F",
+    "error": "#FF5C4A",
+    "sidebarStrong": "#050406",
+    "cardStrong": "#221B26",
+    "borderStrong": "#FFE7C240",
+    "cardBorderStrong": "#FF4B3373"
+  },
+  "syntax": {
+    "comment": "#7F7690",
+    "punctuation": "#9A8FA3",
+    "property": "#F0A58A",
+    "deleted": "#FF5C4A",
+    "inserted": "#6EDB9A",
+    "tag": "#FF5C4A",
+    "constant": "#FF9F5A",
+    "number": "#FF9F5A",
+    "string": "#F3C24F",
+    "attrName": "#E8C07A",
+    "builtin": "#B89CFF",
+    "operator": "#D8C3A5",
+    "variable": "#EDE2CB",
+    "attrValue": "#F3C24F",
+    "keyword": "#FF5C4A",
+    "function": "#67E0C0",
+    "className": "#B89CFF",
+    "regex": "#67E0C0"
+  },
+  "wallpapers": {
+    "home": { "src": "assets/yin-home.svg", "rendering": "auto", "opacity": 1 },
+    "chat": { "src": "assets/yin-chat.svg", "rendering": "auto", "opacity": 1 },
+    "chatColumn": { "src": "assets/yin-column.svg", "rendering": "auto", "opacity": 0.9 }
+  }
+}

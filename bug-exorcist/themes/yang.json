@@ -1,0 +1,55 @@
+// 急急如律令 · 阳 —— 黄符白昼
+// 黄符纸作底，朱砂为主色，墨色正文，石绿/靛蓝/赭石点缀语法
+{
+  "id": "yang",
+  "label": "急急如律令",
+  "mode": "light",
+  "seeds": {
+    // 核心
+    "background": "#F1DFA4",        // 黄符纸
+    "foreground": "#2B1810",        // 松烟墨
+    "primary": "#B8251A",           // 朱砂
+    "primaryForeground": "#FFF4D6",
+    "codeForeground": "#A3271B",    // 行内代码：朱批
+
+    // 表面与状态
+    "sidebar": "#E8D08A",           // 更浓的符黄
+    "card": "#F8EDC8",              // 新裁符纸
+    "homeGlow": "#E0A82E59",        // 香火金光
+    "border": "#5A3A1A24",
+    "cardBorder": "#B8251A2E",      // 朱砂细线
+    "link": "#23508A",              // 靛青
+    "success": "#2D6A3E",           // 石绿
+    "warning": "#8A5300",           // 赭石
+    "error": "#B3261E",
+    "sidebarStrong": "#E2C673",
+    "cardStrong": "#FFF6DA",
+    "borderStrong": "#5A3A1A55",
+    "cardBorderStrong": "#B8251A66"
+  },
+  "syntax": {
+    "comment": "#86704C",
+    "punctuation": "#6B5640",
+    "property": "#8C3B12",
+    "deleted": "#B3261E",
+    "inserted": "#2D6A3E",
+    "tag": "#B8251A",
+    "constant": "#9C4A00",
+    "number": "#9C4A00",
+    "string": "#2F6B3A",
+    "attrName": "#7A4A12",
+    "builtin": "#1F6A7A",
+    "operator": "#5E4632",
+    "variable": "#2B1810",
+    "attrValue": "#2F6B3A",
+    "keyword": "#B8251A",
+    "function": "#1F4E8A",
+    "className": "#7B2F7F",
+    "regex": "#8F4F00"
+  },
+  "wallpapers": {
+    "home": { "src": "assets/yang-home.svg", "rendering": "auto", "opacity": 1 },
+    "chat": { "src": "assets/yang-chat.svg", "rendering": "auto", "opacity": 1 },
+    "chatColumn": { "src": "assets/yang-column.svg", "rendering": "auto", "opacity": 0.9 }
+  }
+}

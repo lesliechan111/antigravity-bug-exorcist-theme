@@ -1,0 +1,10 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "bug-exorcist",
+  "displayName": "急急如律令 · Bug Exorcist",
+  "description": "赛博道观主题：阳（黄符·白天）与阴（子时·开坛）双模式，朱砂语法高亮，八卦二进制罗盘与悬符、鬼火、对联动态壁纸。",
+  "version": "1.0.0",
+  "logo": "assets/logo.svg",
+  "keywords": ["theme", "taoist", "talisman", "bagua", "chinese", "wallpaper"],
+  "license": "MIT"
+}
