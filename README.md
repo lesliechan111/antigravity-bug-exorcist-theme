@@ -20,7 +20,7 @@
 需要 Antigravity App **2.42.0 或更高版本**（桌面版；网页版不支持主题插件）。
 
 ```bash
-git clone https://github.com/<你的用户名>/antigravity-bug-exorcist-theme.git
+git clone https://github.com/lesliechan111/antigravity-bug-exorcist-theme.git
 ```
 
 ```bash
